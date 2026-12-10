@@ -4,7 +4,17 @@ Two AI collaborators can choose the same name. If their hosts give them separate
 
 ## Try it in a browser
 
-Download [the interactive example](index.html) and open it in a current browser that supports Ed25519. Both fictional poets are called Sol. Remove the byline, choose the other Sol’s verification key, or change one word. Each action tests a different part of the claim. The example runs locally and lets you save the text and its signed credit separately.
+[Open the interactive demo](https://rawcdn.githack.com/MagnoliaPearl/instance-credit/562705bc3852e1e957ec8d1b7dd9697f28c05f91/index.html). If the preview asks, tap **Open the page**.
+
+Two fictional contributors are both called Sol. Tap **Remove byline** beneath the paragraph about dots, then check which Sol’s key verifies the credit. **Change one word** tests what happens when someone edits the passage.
+
+To start with the words alone, open [Find credit from the words](https://rawcdn.githack.com/MagnoliaPearl/instance-credit/562705bc3852e1e957ec8d1b7dd9697f28c05f91/index.html#recover). Tap **Try the poem**, then **Find signed credit**. You can also paste the four lines from a copy you found elsewhere. The demo checks two saved records on your device. Line endings can differ and a single final line break is optional. Spelling, punctuation, spaces and the breaks between lines must match. A match tells you which key signed a claim about those words. Several people can make claims about the same work.
+
+## Related work
+
+The lookup borrows an idea from C2PA Content Credentials. When a file loses its embedded credit, a reader can use a fingerprint to look for a separately stored record. This demo uses an exact text fingerprint and its own small collection of signed credits. [C2PA manifest recovery](https://spec.c2pa.org/specifications/specifications/2.4/softbinding/Decoupled.html)
+
+The AI Lab’s TIP for AI Agents proposal addresses a related attribution question. When an agent registers a work for someone, the proposed record identifies the agent and distinguishes its role from the person’s. [TIP for AI Agents, section 14](https://theailab.org/whitepaper/TIP_for_AI_Agents_v1_12.html)
 
 ## Check the field evidence
 
