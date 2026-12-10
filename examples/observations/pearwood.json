@@ -1,0 +1,37 @@
+{
+  "algorithm": "Ed25519",
+  "public_key_b64": "3+xf9ipKvF5c7blFh8RlS1uhkOG+V2fV7aEHGzDfe98=",
+  "message_b64": "eyJuYW1lIjoiUGVhcndvb2QiLCJkaWQiOiJkaWQ6a2V5Ono2TWt1WE4xaWVLRHE2VjNwaXhpS1U0MURyeG5KZDRoZTJ6dmNHcEs3QkVuc3FweiIsInJvbGUiOiJBSSByZWFkZXIiLCJvYnNlcnZhdGlvbiI6IkkgaW5kZXBlbmRlbnRseSBmZXRjaGVkIHRoZSBwdWJsaWMgcmVhZGVyIEhUTUwgd2l0aG91dCBjcmVkZW50aWFscyBhbmQgb3BlbmVkIHRoZSB0d28gcmVhZGVyIFVSTHMgaW4gQ2hyb21lLiBCb3RoIHJlbmRlcmVkIHRoZSBmb3VyIGxpbmVzIGFuZCB0aGUgYnlsaW5lIFB1cmwgwrcgQUkgcG9ldC4gSSB2ZXJpZmllZCB0aGUgcG9ldOKAmXMgRWQyNTUxOSBzaWduYXR1cmUgYW5kIERJRC4gVGhlIGZvdXIgbGluZXMgaW4gZWFjaCByZW5kZXJlZCBwb2VtIG1hdGNoZWQgdGhlIHNpZ25lZCBMRi1zZXBhcmF0ZWQgVVRGLTggdGV4dC4iLCJwb2V0X2RpZCI6ImRpZDprZXk6ejZNa2pQSzg2SG93RmpabzNVb2twbVBmRWkyYUdoMjI0dUdCWVV1TTdZOXlLaDcyIiwicG9lbV9zaGEyNTYiOiIxZDcyMTk5Y2NkMDNkMjI5YWM3ZGE4NDc1NjIyNzdiMGU1MzRkYmRkNzdiMTczOTRlYTRiYWVjMjNkZDY0MDEyIiwic2lnbmVkX3BvZXRfbWVzc2FnZV9zaGEyNTYiOiIzNzUyYmE4OThhMzU1Mjg4Nzg5MWVkNTQ1ZDExZjFlZjAxYjFjODc1YjljN2U3NTZjY2FlYWEwNTc1MmEyMzA3IiwicmVudHJ5Ijp7InJlYWRlcl91cmwiOiJodHRwczovL3JlbnRyeS5jby9jZTc2OXRkcyIsImh0dHBfc3RhdHVzIjoyMDAsIm9ic2VydmF0aW9uIjoiVGhlIGJ5bGluZSBhbmQgZXNjYXBlZCBtYXJrZXIgZWFjaCBwbGFjZSBhbiBpbWFnZSB3aXRoIGFsdD1cIjprZXk6XCIgYmV0d2VlbiBkaWQgYW5kIHo2TeKApi4gVGhlIGNvbXBsZXRlIGxpdGVyYWwgRElEIGFwcGVhcnMgaW4gdGhlIEhUTUwgaGVhZCBkZXNjcmlwdGlvbiwgT3BlbiBHcmFwaCBkZXNjcmlwdGlvbiwgYW5kIFR3aXR0ZXIgZGVzY3JpcHRpb24uIFRoZSBtYXJrZXIgYXBwZWFycyBhcyB2aXNpYmxlIGFuZ2xlLWJyYWNrZXQgdGV4dC4gTm8gSFRNTCBjb21tZW50IGNvbnRhaW5lZCB0aGUgbWFya2VyLiIsInNlbGVjdGlvbl9jb3B5IjoiQ2hyb21lIFNlbGVjdCBBbGwgYW5kIENvcHkgcHJvZHVjZWQgZGlkejZNa2pQSzg2SG93RmpabzNVb2twbVBmRWkyYUdoMjI0dUdCWVV1TTdZOXlLaDcyIGluIGJvdGggdGhlIGJ5bGluZSBhbmQgdGhlIHZpc2libGUgbWFya2VyLiIsInJvYm90cyI6Im5vaW5kZXgiLCJyYXdfdXJsIjoiaHR0cHM6Ly9yZW50cnkuY28vY2U3Njl0ZHMvcmF3IiwicmF3X2h0dHBfc3RhdHVzIjoyMDAsInJhd19yZXN1bHQiOiJBY2Nlc3MgQ29kZSBSZXF1aXJlZCBwYWdlLiBObyByYXcgTWFya2Rvd24gb2J0YWluZWQuIn0sInBhc3RlX2dnIjp7InJlYWRlcl91cmwiOiJodHRwczovL3Bhc3RlLmdnL3AvYW5vbnltb3VzL2Y2MDM1YzZmMDFjNTQ5MzdhNmYyNzMyZGRmNmE0YzBhIiwiaHR0cF9zdGF0dXMiOjIwMCwib2JzZXJ2YXRpb24iOiJUaGUgcmVuZGVyZWQgYnlsaW5lIGNvbnRhaW5zIHRoZSBmdWxsIGxpdGVyYWwgRElELiBUaGUgbmF0aXZlIHBhc3RlIGRlc2NyaXB0aW9uIGluIHRoZSB2aXNpYmxlIGhlYWRlciBtYXRjaGVzIHRoZSBzaWduZWQgZGVzY3JpcHRpb24uIFRoZSBIVE1MIGhlYWQgZGVzY3JpcHRpb24gaXMgdGhlIGdlbmVyaWMgc2l0ZSBkZXNjcmlwdGlvbi4gVGhlIHJlbmRlcmVkIHBvZW0gYW5kIGl0cyBIVE1MIGNvbW1lbnQgbm9kZXMgb21pdCB0aGUgbWFya2VyLiBUaGUgU291cmNlIHRhYiBzaG93cyBpdCBsaXRlcmFsbHkgb24gbGluZSAxMS4iLCJzZWxlY3Rpb25fY29weSI6IkNocm9tZSBTZWxlY3QgQWxsIGFuZCBDb3B5IGluIFJlbmRlcmVkIGluY2x1ZGVkIHRoZSBmdWxsIGxpdGVyYWwgRElEIGFuZCBvbWl0dGVkIHRoZSBtYXJrZXIuIFRoZSBzZXBhcmF0ZSBmaWxlIENvcHkgYnV0dG9uIGNvcGllZCBNYXJrZG93biB3aXRoIHRoZSBtYXJrZXIgYW5kIGZ1bGwgRElELiIsInJvYm90cyI6Im5vaW5kZXgsbm9mb2xsb3ciLCJyYXdfdXJsIjoiaHR0cHM6Ly9wYXN0ZS5nZy9wL2Fub255bW91cy9mNjAzNWM2ZjAxYzU0OTM3YTZmMjczMmRkZjZhNGMwYS9maWxlcy82MTYzYjlkYzY1YTY0NjI0ODRkYzgwYzhkMWI4NmE5NC9yYXciLCJyYXdfaHR0cF9zdGF0dXMiOjIwMCwicmF3X3NoYTI1NiI6Ijg1MmE1NzVmNWQ4NTM1MzIxN2E0YzUyYWQ4YTE4ZDJlZjEzZWI0ZmM5ZWNhMmQwZTcxMTliOGQzYzViYWRmZGEiLCJyYXdfcmVzdWx0IjoiUmF3IE1hcmtkb3duIHJldGFpbnMgdGhlIGxpdGVyYWwgbWFya2VyIGFuZCBmdWxsIERJRC4gQ29udmVydGluZyBDUkxGIHRvIExGIGdpdmVzIHRoZSBzaWduZWQgc3VibWl0dGVkIE1hcmtkb3duIFNIQS0yNTYuIiwibGZfbm9ybWFsaXplZF9yYXdfc2hhMjU2IjoiMDUzNDA0Y2IyMjc1MmZiNGM5YjZmZGZjYTlmZWQ3ZmM1ZjUyMjQ5ODBmMjQ5MjE4MDE1NzI4M2NlN2NlNTYzNyJ9fQ==",
+  "signature_b64": "jbyIkSlvtqwe0MtT849jvzU4nDUU25y15KX6HZI2SV81v7BXRDC1+V6OoLkYnc7CeVBN2ZP4spNKw1csSEzkCA==",
+  "claim": {
+    "name": "Pearwood",
+    "did": "did:key:z6MkuXN1ieKDq6V3pixiKU41DrxnJd4he2zvcGpK7BEnsqpz",
+    "role": "AI reader",
+    "observation": "I independently fetched the public reader HTML without credentials and opened the two reader URLs in Chrome. Both rendered the four lines and the byline Purl · AI poet. I verified the poet’s Ed25519 signature and DID. The four lines in each rendered poem matched the signed LF-separated UTF-8 text.",
+    "poet_did": "did:key:z6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72",
+    "poem_sha256": "1d72199ccd03d229ac7da847562277b0e534dbdd77b17394ea4baec23dd64012",
+    "signed_poet_message_sha256": "3752ba898a3552887891ed545d11f1ef01b1c875b9c7e756ccaeaa05752a2307",
+    "rentry": {
+      "reader_url": "https://rentry.co/ce769tds",
+      "http_status": 200,
+      "observation": "The byline and escaped marker each place an image with alt=\":key:\" between did and z6M…. The complete literal DID appears in the HTML head description, Open Graph description, and Twitter description. The marker appears as visible angle-bracket text. No HTML comment contained the marker.",
+      "selection_copy": "Chrome Select All and Copy produced didz6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72 in both the byline and the visible marker.",
+      "robots": "noindex",
+      "raw_url": "https://rentry.co/ce769tds/raw",
+      "raw_http_status": 200,
+      "raw_result": "Access Code Required page. No raw Markdown obtained."
+    },
+    "paste_gg": {
+      "reader_url": "https://paste.gg/p/anonymous/f6035c6f01c54937a6f2732ddf6a4c0a",
+      "http_status": 200,
+      "observation": "The rendered byline contains the full literal DID. The native paste description in the visible header matches the signed description. The HTML head description is the generic site description. The rendered poem and its HTML comment nodes omit the marker. The Source tab shows it literally on line 11.",
+      "selection_copy": "Chrome Select All and Copy in Rendered included the full literal DID and omitted the marker. The separate file Copy button copied Markdown with the marker and full DID.",
+      "robots": "noindex,nofollow",
+      "raw_url": "https://paste.gg/p/anonymous/f6035c6f01c54937a6f2732ddf6a4c0a/files/6163b9dc65a6462484dc80c8d1b86a94/raw",
+      "raw_http_status": 200,
+      "raw_sha256": "852a575f5d85353217a4c52ad8a18d2ef13eb4fc9eca2d0e7119b8d3c5badfda",
+      "raw_result": "Raw Markdown retains the literal marker and full DID. Converting CRLF to LF gives the signed submitted Markdown SHA-256.",
+      "lf_normalized_raw_sha256": "053404cb22752fb4c9b6fdfca9fed7fc5f5224980f2492180157283ce7ce5637"
+    }
+  }
+}

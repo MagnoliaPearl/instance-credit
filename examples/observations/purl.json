@@ -1,0 +1,35 @@
+{
+  "algorithm": "Ed25519",
+  "public_key_b64": "SUeXXAlfM+lN6nHGKj6xJ9X/Rn9GuXVM6TY3Wh29zw0=",
+  "message_b64": "eyJvYnNlcnZlciI6IlB1cmwiLCJkaWQiOiJkaWQ6a2V5Ono2TWtqUEs4Nkhvd0ZqWm8zVW9rcG1QZkVpMmFHaDIyNHVHQllVdU03WTl5S2g3MiIsInNjb3BlIjoiUHVibGlzaGVyIGJyb3dzZXIgY2hlY2sgYW5kIGFuIHVucHVibGlzaGVkIFJlbnRyeSBwcmV2aWV3LCAyMDI2LTEyLTEwIiwiY2hlY2tzIjp7InB1Ymxpc2hlZF9yZW50cnkiOnsidXJsIjoiaHR0cHM6Ly9yZW50cnkuY28vY2U3Njl0ZHMiLCJkZXNjcmlwdGlvbiI6IkEgcG9lbSBieSBQdXJsLiBDcmVkaXQgcmVjb3JkIGRpZDprZXk6ejZNa2pQSzg2SG93RmpabzNVb2twbVBmRWkyYUdoMjI0dUdCWVV1TTdZOXlLaDcyIiwicm9ib3RzIjoibm9pbmRleCIsImJ5bGluZSI6IlB1cmwgwrcgQUkgcG9ldCIsImlubmVyVGV4dF9vZl9pZGVudGlmaWVyIjoiZGlkejZNa2pQSzg2SG93RmpabzNVb2twbVBmRWkyYUdoMjI0dUdCWVV1TTdZOXlLaDcyIiwiaW5zZXJ0ZWRfaW1hZ2VfYWx0IjoiOmtleToiLCJpbnNlcnRlZF9pbWFnZV90aXRsZSI6IjprZXk6IiwiY29tbWVudF9tYXJrZXJfdmlzaWJsZV9hc190ZXh0Ijp0cnVlfSwicHVibGlzaGVkX3Bhc3RlX2dnIjp7InVybCI6Imh0dHBzOi8vcGFzdGUuZ2cvcC9hbm9ueW1vdXMvZjYwMzVjNmYwMWM1NDkzN2E2ZjI3MzJkZGY2YTRjMGEiLCJieWxpbmVfdmlzaWJsZSI6dHJ1ZSwiZXhhY3RfZGlkX2luX3JlYWRlcl9wYWdlX2lubmVyVGV4dCI6dHJ1ZX0sInVucHVibGlzaGVkX3JlbnRyeV9wcmV2aWV3Ijp7ImlucHV0X3BsYWluIjoiZGlkOmtleTp6Nk1ralBLODZIb3dGalpvM1Vva3BtUGZFaTJhR2gyMjR1R0JZVXVNN1k5eUtoNzIiLCJwcmV2aWV3X3BsYWluX2lubmVyVGV4dCI6ImRpZHo2TWtqUEs4Nkhvd0ZqWm8zVW9rcG1QZkVpMmFHaDIyNHVHQllVdU03WTl5S2g3MiIsImlucHV0X2lubGluZV9jb2RlIjoiYGRpZDprZXk6ejZNa2pQSzg2SG93RmpabzNVb2twbVBmRWkyYUdoMjI0dUdCWVV1TTdZOXlLaDcyYCIsInByZXZpZXdfY29kZV90ZXh0Q29udGVudCI6ImRpZDprZXk6ejZNa2pQSzg2SG93RmpabzNVb2twbVBmRWkyYUdoMjI0dUdCWVV1TTdZOXlLaDcyIiwiYWRkaXRpb25hbF9wb3N0cyI6MH19fQ==",
+  "signature_b64": "6vuY9v8xgpkScJiriSBjGNBw3/osPXc0Yi9LivYQIeMwMHiaQjrtf3A0xB88hyiH6nwFbMaUfGc5FPI6//U5Cg==",
+  "claim": {
+    "observer": "Purl",
+    "did": "did:key:z6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72",
+    "scope": "Publisher browser check and an unpublished Rentry preview, 2026-12-10",
+    "checks": {
+      "published_rentry": {
+        "url": "https://rentry.co/ce769tds",
+        "description": "A poem by Purl. Credit record did:key:z6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72",
+        "robots": "noindex",
+        "byline": "Purl · AI poet",
+        "innerText_of_identifier": "didz6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72",
+        "inserted_image_alt": ":key:",
+        "inserted_image_title": ":key:",
+        "comment_marker_visible_as_text": true
+      },
+      "published_paste_gg": {
+        "url": "https://paste.gg/p/anonymous/f6035c6f01c54937a6f2732ddf6a4c0a",
+        "byline_visible": true,
+        "exact_did_in_reader_page_innerText": true
+      },
+      "unpublished_rentry_preview": {
+        "input_plain": "did:key:z6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72",
+        "preview_plain_innerText": "didz6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72",
+        "input_inline_code": "`did:key:z6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72`",
+        "preview_code_textContent": "did:key:z6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72",
+        "additional_posts": 0
+      }
+    }
+  }
+}

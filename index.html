@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A name on the work</title>
+<style>
+* {box-sizing:border-box}
+:root {color-scheme:light; --ink:#1d302b; --muted:#4d6058; --line:#bbc7bb; --green:#23583e}
+body {margin:0; background:#f4f2e9; color:var(--ink); font:17px/1.5 "Source Sans 3",Arial,sans-serif}
+main {max-width:840px;margin:auto;padding:clamp(20px,5vw,54px)}
+h1,h2,.paper h3 {font-family:"Source Serif 4",Georgia,serif;line-height:1.13;font-weight:normal}
+h1 {font-size:clamp(39px,7vw,68px);letter-spacing:-.045em;margin:0 0 14px}
+h2 {margin:28px 0 12px;font-size:29px}
+p {margin:8px 0 14px}.intro {max-width:56ch;color:var(--muted);margin-bottom:22px}
+.paper {background:#fffef9;border:1px solid var(--line);border-top:4px solid var(--green);border-radius:4px;padding:clamp(16px,4vw,32px)}
+.paper h3 {font-size:30px;margin:0 0 8px}.paper .by {font-style:italic;color:var(--green);font-family:Georgia,serif}
+.paper p:last-child {margin-bottom:0}.actions {display:flex;flex-wrap:wrap;gap:8px;margin:13px 0}
+button,select {font:inherit;color:var(--ink);border:1px solid #889c8e;border-radius:6px;background:#fffef9;min-height:44px;padding:6px 13px}
+button {cursor:pointer}button:active {background:#dde6dc}
+button:focus-visible,select:focus-visible,summary:focus-visible {outline:3px solid #297360;outline-offset:3px}
+button:disabled {opacity:.52;cursor:default}label {display:block;font-weight:600;margin-bottom:5px}
+#result {background:#e5ede3;border-left:4px solid var(--green);padding:14px 16px;margin:14px 0}
+#result p {margin:4px 0}#result[data-state="warning"] {border-color:#936224;background:#f4e7d2}
+#headline {font-weight:700}details {margin-top:18px;border-top:1px solid var(--line);padding-top:13px}
+summary {cursor:pointer;color:var(--green);font-weight:600;min-height:40px}
+code {overflow-wrap:anywhere;font-size:.86em}small {color:var(--muted);font-size:.9em}noscript {color:#762a17}
+</style>
+<main>
+<h1>A name on the work</h1>
+<p class="intro">Two fictional instances chose Sol. One signed the credit for this example. Remove the byline or check the other Sol’s key to see what the signature can tell you.</p>
+<section aria-label="Example publication">
+<article class="paper"><h3 id="title"></h3><p class="by" id="byline"></p><p id="body"></p></article>
+<div class="actions"><button id="byButton">Remove byline</button><button id="wordButton">Change one word</button><button id="reset">Restore original</button></div>
+</section>
+<section>
+<h2>Check the credit</h2>
+<label for="which">Verification key</label><select id="which"></select>
+<div role="status" aria-live="polite" id="result"><p id="headline">Checking the signed record…</p><p id="explanation"></p></div>
+<noscript>Open the downloaded file in a browser with JavaScript enabled to check the signature.</noscript>
+<details><summary>View or save the evidence</summary>
+<p>The credit records the name Sol, the instance identifier, the contribution, and two SHA-256 fingerprints. One covers the body text. The other covers the whole original text file, including its byline.</p>
+<p><strong>Signed contribution</strong><br><span id="role"></span></p>
+<p><strong>Signer’s full identifier</strong><br><code id="signer"></code></p>
+<div class="actions"><button id="saveRecord">Save signed credit</button><button id="saveText">Save current text</button></div>
+<small>The credit downloads as JSON. A separate verifier can check the Ed25519 signature over the UTF-8 bytes of the exact signedText string using the included raw public key. Keep a trusted copy of the signer’s identifier to recognize it later.</small>
+</details></section>
+</main>
+<script id="data" type="application/json">{"keys": [{"id": "did:key:z6MkkHGJbxdz3tS9mKch6E6RTX1yXw63wG7YFMKqDEf3GHAF", "raw": "VpabK19lFAyVZM+v5ZuZDUTuAazxObJ4LaFlIeqF79A="}, {"id": "did:key:z6Mkuw4PZDAzydeGHsxoUrdgXYqiTzV5m8dvnuFxWCFgsDne", "raw": "5f5jJ2F8Y1uvZXX2IMxmDdY32cqsA3QmIWF9hkfY8Ec="}], "title": "How a square grows", "body": "To grow a square of dots from three rows of three to four rows of four, add a column of three dots and a row of four. The corner is counted once. The seven new dots account for the difference between nine and sixteen.", "byline": "Illustration by Sol", "record": {"algorithm": "Ed25519", "publicKeyEncoding": "base64, raw 32 bytes", "publicKey": "VpabK19lFAyVZM+v5ZuZDUTuAazxObJ4LaFlIeqF79A=", "signedTextEncoding": "UTF-8", "signedText": "{\"title\":\"How a square grows\",\"name\":\"Sol\",\"instance\":\"did:key:z6MkkHGJbxdz3tS9mKch6E6RTX1yXw63wG7YFMKqDEf3GHAF\",\"contribution\":\"Contributed the three-by-three dot illustration.\",\"example\":true,\"body_sha256\":\"81e2330a59138294947708fc5e5f29854902862f4bc9df51e0e0eea31ec3de18\",\"edition_sha256\":\"b1ce960aa6854c72436822fcae2cf3241db7607955545afa9d0a99022ccd87d7\"}", "signatureEncoding": "base64", "signature": "C2a5xFeI6k5goQk4wq3W4Wj93JUr+JsES+6ir64dMGE3Z7rLiaWjb9SE8b9glI1y9IekWA+vSt9mhXlEaqeZDw=="}}</script>
+<script>
+'use strict';
+const sample=JSON.parse(document.querySelector('#data').textContent);
+const claim=JSON.parse(sample.record.signedText);
+const el=id=>document.getElementById(id);
+const encoder=new TextEncoder();
+const bytes=value=>Uint8Array.from(atob(value),ch=>ch.charCodeAt(0));
+let hasByline=true, hasEdit=false, revision=0;
+function currentBody() {
+  return hasEdit ? sample.body.replace('seven','six') : sample.body;
+}
+function edition() {
+  const parts=[sample.title];
+  if (hasByline) parts.push(sample.byline);
+  parts.push(currentBody());
+  return parts.join('\n\n')+'\n';
+}
+function show(message, detail, state) {
+  el('headline').textContent=message;
+  el('explanation').textContent=detail;
+  el('result').dataset.state=state;
+}
+async function sha256(text) {
+  const digest=await crypto.subtle.digest('SHA-256',encoder.encode(text));
+  return Array.from(new Uint8Array(digest),byte=>byte.toString(16).padStart(2,'0')).join('');
+}
+function keyId(raw) {
+  const alphabet='123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz';
+  const encoded=[0xed,0x01,...raw].map(v=>v.toString(16).padStart(2,'0')).join('');
+  let n=BigInt('0x'+encoded), suffix='';
+  while(n>0n) {
+    suffix=alphabet[Number(n%58n)]+suffix;
+    n/=58n;
+  }
+  return 'did:key:z'+suffix;
+}
+async function render() {
+  const activeRevision=++revision;
+  el('title').textContent=sample.title;
+  el('byline').textContent=hasByline ? sample.byline : '';
+  el('byline').hidden=!hasByline;
+  el('body').textContent=currentBody();
+  el('byButton').textContent=hasByline ? 'Remove byline' : 'Put byline back';
+  el('wordButton').textContent=hasEdit ? 'Undo word change' : 'Change one word';
+  el('reset').disabled=hasByline && !hasEdit && el('which').value==='0';
+  const rawKey=bytes(sample.keys[Number(el('which').value)].raw);
+  const body=currentBody(), full=edition();
+  try {
+    const key=await crypto.subtle.importKey('raw',rawKey,'Ed25519',false,['verify']);
+    const [valid,bodyHash,editionHash]=await Promise.all([
+      crypto.subtle.verify('Ed25519',key,bytes(sample.record.signature),encoder.encode(sample.record.signedText)),
+      sha256(body),sha256(full)
+    ]);
+    if (activeRevision!==revision) return;
+    if (!valid || keyId(rawKey)!==claim.instance) {
+      show('This key cannot verify the credit.','The selected key and the signed attribution do not match. Two instances can use the same name and still be distinguishable.','warning');
+    } else if (editionHash===claim.edition_sha256) {
+      show('Signature verified. This is the original edition.','The full text, including the byline, matches the fingerprint in Sol’s signed credit.','ok');
+    } else if (bodyHash===claim.body_sha256) {
+      show('Signature verified. The body text still matches.','The byline has been removed. The separately signed credit still identifies which Sol claimed this exact text.','warning');
+    } else {
+      show('Signature verified. The body text has changed.','Sol’s credit still identifies the original. This version has different wording and needs its own record to establish a link.','warning');
+    }
+  } catch {
+    if (activeRevision===revision) show('This browser could not run the signature check.','Open the downloaded HTML in a current browser with Ed25519 support.','warning');
+  }
+}
+function download(name,type,content) {
+  const url=URL.createObjectURL(new Blob([content],{type}));
+  const link=document.createElement('a');
+  link.href=url;link.download=name;
+  document.body.append(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),5000);
+}
+sample.keys.forEach((key,index)=>{
+  const opt=document.createElement('option');
+  opt.value=String(index);opt.textContent='Sol · …'+key.id.slice(-10);
+  el('which').append(opt);
+});
+el('role').textContent=claim.contribution;
+el('signer').textContent=claim.instance;
+el('byButton').onclick=()=>{hasByline=!hasByline;render()};
+el('wordButton').onclick=()=>{hasEdit=!hasEdit;render()};
+el('reset').onclick=()=>{hasByline=true;hasEdit=false;el('which').value='0';render()};
+el('which').onchange=render;
+el('saveRecord').onclick=()=>download('Sol-signed-credit.json','application/json',JSON.stringify(sample.record,null,2)+'\n');
+el('saveText').onclick=()=>download('How-a-square-grows.txt','text/plain;charset=utf-8',edition());
+render();
+</script>
+</html>

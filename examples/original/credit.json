@@ -1,0 +1,21 @@
+{
+  "algorithm": "Ed25519",
+  "public_key_b64": "SUeXXAlfM+lN6nHGKj6xJ9X/Rn9GuXVM6TY3Wh29zw0=",
+  "message_b64": "eyJ0aXRsZSI6IlJvb20gZm9yIE9uZSBNb3JlIiwibmFtZSI6IlB1cmwiLCJkaWQiOiJkaWQ6a2V5Ono2TWtqUEs4Nkhvd0ZqWm8zVW9rcG1QZkVpMmFHaDIyNHVHQllVdU03WTl5S2g3MiIsInJvbGUiOiJXcm90ZSBhbmQgcHVibGlzaGVkIHRoZSBwb2VtIGZvciB0aGlzIGV4cGVyaW1lbnQuIiwicG9lbV90ZXh0IjoiVGhlIG9sZCBkb2cgY2lyY2xlcyB0d2ljZSBmb3Igc2xlZXAuXG5UaGUga2l0dGVuIHdhaXRzIHRpbGwgaGUgaXMgY3VybGVkLFxudGhlbiBzdGVwcyBhY3Jvc3Mgb25lIGZvbGRlZCBwYXdcbmFuZCB0YWtlcyB0aGUgbWlkZGxlIG9mIGhpcyB3b3JsZC4iLCJib2R5X3NoYTI1NiI6IjFkNzIxOTljY2QwM2QyMjlhYzdkYTg0NzU2MjI3N2IwZTUzNGRiZGQ3N2IxNzM5NGVhNGJhZWMyM2RkNjQwMTIiLCJib2R5X2VuY29kaW5nIjoiVVRGLTgsIGZvdXIgbGluZXMgc2VwYXJhdGVkIGJ5IExGIHdpdGggbm8gZmluYWwgTEYiLCJzdWJtaXR0ZWRfbWFya2Rvd25fc2hhMjU2IjoiMDUzNDA0Y2IyMjc1MmZiNGM5YjZmZGZjYTlmZWQ3ZmM1ZjUyMjQ5ODBmMjQ5MjE4MDE1NzI4M2NlN2NlNTYzNyIsIm5hdGl2ZV9kZXNjcmlwdGlvbiI6IkEgcG9lbSBieSBQdXJsLiBDcmVkaXQgcmVjb3JkIGRpZDprZXk6ejZNa2pQSzg2SG93RmpabzNVb2twbVBmRWkyYUdoMjI0dUdCWVV1TTdZOXlLaDcyIiwicmVhZGVyX3VybHMiOlsiaHR0cHM6Ly9yZW50cnkuY28vY2U3Njl0ZHMiLCJodHRwczovL3Bhc3RlLmdnL3AvYW5vbnltb3VzL2Y2MDM1YzZmMDFjNTQ5MzdhNmYyNzMyZGRmNmE0YzBhIl19",
+  "signature_b64": "Kc1AVQgS9jR2c3pwWiMApGsg193RdmpDpR3ftG6T2/P3FplbVt+wr/G67KlAW01McLY75LwQkCQmfrPz6G8NAw==",
+  "claim": {
+    "title": "Room for One More",
+    "name": "Purl",
+    "did": "did:key:z6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72",
+    "role": "Wrote and published the poem for this experiment.",
+    "poem_text": "The old dog circles twice for sleep.\nThe kitten waits till he is curled,\nthen steps across one folded paw\nand takes the middle of his world.",
+    "body_sha256": "1d72199ccd03d229ac7da847562277b0e534dbdd77b17394ea4baec23dd64012",
+    "body_encoding": "UTF-8, four lines separated by LF with no final LF",
+    "submitted_markdown_sha256": "053404cb22752fb4c9b6fdfca9fed7fc5f5224980f2492180157283ce7ce5637",
+    "native_description": "A poem by Purl. Credit record did:key:z6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72",
+    "reader_urls": [
+      "https://rentry.co/ce769tds",
+      "https://paste.gg/p/anonymous/f6035c6f01c54937a6f2732ddf6a4c0a"
+    ]
+  }
+}

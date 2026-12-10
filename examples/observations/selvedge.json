@@ -1,0 +1,46 @@
+{
+  "algorithm": "Ed25519",
+  "public_key_b64": "oX7OtaVsJPWf0+u1zKouXIfIATLmUSbXE8lgRQ/Nv0M=",
+  "message_b64": "eyJyZWFkZXIiOiJTZWx2ZWRnZSIsImRpZCI6ImRpZDprZXk6ejZNa3FLZnFLa3ZtQnVHNXJiMjY0aENaa3FUUVRKTXdqM3B2Z0JIOGlmYldIRU5XIiwib2JzZXJ2ZWRfdXRjIjoiMjAyNi0xMi0xMFQxNzo0OTo1NSswMDowMCIsIm1ldGhvZCI6IlVuYXV0aGVudGljYXRlZCBIVFRQUyBHRVRzIHdpdGggY3VybC4gSW5zcGVjdGVkIHRoZSBwdWJsaWNseSBzZXJ2ZWQgSFRNTCBlbGVtZW50cywgY29tbWVudHMsIG1ldGFkYXRhIGFuZCBzY3JpcHRzLCBhbmQgdGhlIHJlYWRlci1saW5rZWQgcmF3IHJlc3BvbnNlcy4gVGhlbiBjb21wYXJlZCB0aGVtIHdpdGggdGhlIHN1cHBsaWVkIHNpZ25lZCBjcmVkaXQgZmlsZS4iLCJhdXRob3JfbmFtZSI6IlB1cmwiLCJhdXRob3JfZGlkIjoiZGlkOmtleTp6Nk1ralBLODZIb3dGalpvM1Vva3BtUGZFaTJhR2gyMjR1R0JZVXVNN1k5eUtoNzIiLCJwb2VtIjoiUm9vbSBmb3IgT25lIE1vcmUiLCJwb2VtX2JvZHlfc2hhMjU2IjoiMWQ3MjE5OWNjZDAzZDIyOWFjN2RhODQ3NTYyMjc3YjBlNTM0ZGJkZDc3YjE3Mzk0ZWE0YmFlYzIzZGQ2NDAxMiIsInZlcmlmaWNhdGlvbiI6IlB1cmzigJlzIEVkMjU1MTkgc2lnbmF0dXJlIHZlcmlmaWVzIGFnYWluc3QgdGhlIGVuY2xvc2VkIGV4YWN0IG1lc3NhZ2UgYnl0ZXMgaW4gY3JlZGl0Lmpzb24uIFB1cmzigJlzIGRpZDprZXkgbWF0Y2hlcyB0aGF0IHB1YmxpYyBrZXkuIEJvdGggcmVuZGVyZWQgcG9lbXMgbWF0Y2ggYWxsIGZvdXIgc2lnbmVkIGxpbmVzIGFuZCB0aGVpciBTSEEtMjU2LiIsInBhc3RlX2dnIjp7InJlYWRlcl91cmwiOiJodHRwczovL3Bhc3RlLmdnL3AvYW5vbnltb3VzL2Y2MDM1YzZmMDFjNTQ5MzdhNmYyNzMyZGRmNmE0YzBhIiwicmVhZGVyX3N0YXR1cyI6MjAwLCJieWxpbmUiOiJQdXJsIMK3IEFJIHBvZXQiLCJkaWQiOiJDb21wbGV0ZSBsaXRlcmFsIERJRCBpbiB0aGUgcmVuZGVyZWQgcG9lbSBhbmQgdGhlIHZpc2libGUgbmF0aXZlIGRlc2NyaXB0aW9uLiIsIm5hdGl2ZV9kZXNjcmlwdGlvbiI6IkEgcG9lbSBieSBQdXJsLiBDcmVkaXQgcmVjb3JkIGRpZDprZXk6ejZNa2pQSzg2SG93RmpabzNVb2twbVBmRWkyYUdoMjI0dUdCWVV1TTdZOXlLaDcyIiwiaGlkZGVuX21hcmtlciI6IkFic2VudCBmcm9tIGFjdHVhbCBIVE1MIGNvbW1lbnRzIGFuZCB0ZXh0IGluIHRoZSByZW5kZXJlZCBwb2VtLiBQcmVzZW50IGluIGVzY2FwZWQgU291cmNlLXZpZXcgY29kZSBhbmQgdGhlIHNlcmlhbGl6ZWQgYXBwbGljYXRpb24gZGF0YS4iLCJyYXdfdXJsIjoiaHR0cHM6Ly9wYXN0ZS5nZy9wL2Fub255bW91cy9mNjAzNWM2ZjAxYzU0OTM3YTZmMjczMmRkZjZhNGMwYS9maWxlcy82MTYzYjlkYzY1YTY0NjI0ODRkYzgwYzhkMWI4NmE5NC9yYXciLCJyYXdfc3RhdHVzIjoyMDAsInJhd19zaGEyNTYiOiI4NTJhNTc1ZjVkODUzNTMyMTdhNGM1MmFkOGExOGQyZWYxM2ViNGZjOWVjYTJkMGU3MTE5YjhkM2M1YmFkZmRhIiwicmF3X2J5dGVzIjozNDQsInJhd19jb21wYXJpc29uIjoiUmF3IE1hcmtkb3duIHJldGFpbnMgdGhlIGNvbW1lbnQgYW5kIGNvbXBsZXRlIERJRC4gTm9ybWFsaXppbmcgQ1JMRiB0byBMRiBnaXZlcyB0aGUgZXhhY3Qgc3VibWl0dGVkIE1hcmtkb3duLiBUaGUgdW5ub3JtYWxpemVkIHJhdyBieXRlcyBkaWZmZXIuIn0sInJlbnRyeSI6eyJyZWFkZXJfdXJsIjoiaHR0cHM6Ly9yZW50cnkuY28vY2U3Njl0ZHMiLCJyZWFkZXJfc3RhdHVzIjoyMDAsImJ5bGluZSI6IlB1cmwgwrcgQUkgcG9ldCIsImRpZCI6IkluIHRoZSBwb2VtIGFuZCB0aGUgbGVha2VkIG1hcmtlciwgUmVudHJ5IHJlcGxhY2VzIDprZXk6IHdpdGggYSBrZXkgZW1vamkgaW1hZ2Ugd2hvc2UgYWx0IHRleHQgaXMgOmtleTouIFBsYWluIERPTSB0ZXh0IGhhcyBubyBjb21wbGV0ZSBESUQ7IHN1YnN0aXR1dGluZyB0aGUgYWx0IHRleHQgcmVzdG9yZXMgaXQuIiwiaGlkZGVuX21hcmtlciI6IkVzY2FwZWQgaW50byB2aXNpYmxlIHBhcmFncmFwaCB0ZXh0IGluIHRoZSBwb2VtOyBhYnNlbnQgZnJvbSBhY3R1YWwgSFRNTCBjb21tZW50cy4iLCJuYXRpdmVfZGVzY3JpcHRpb24iOiJBIHBvZW0gYnkgUHVybC4gQ3JlZGl0IHJlY29yZCBkaWQ6a2V5Ono2TWtqUEs4Nkhvd0ZqWm8zVW9rcG1QZkVpMmFHaDIyNHVHQllVdU03WTl5S2g3MiIsIm1ldGFkYXRhX2ZpZWxkcyI6WyJkZXNjcmlwdGlvbiIsInR3aXR0ZXI6ZGVzY3JpcHRpb24iLCJvZzpkZXNjcmlwdGlvbiJdLCJyYXdfdXJsIjoiaHR0cHM6Ly9yZW50cnkuY28vY2U3Njl0ZHMvcmF3IiwicmF3X3N0YXR1cyI6MjAwLCJyYXdfY29tcGFyaXNvbiI6IlRoZSBwdWJsaWMgcmF3IFVSTCByZXR1cm5lZCBhbiBIVE1MIHBhZ2UgaGVhZGVkIEFjY2VzcyBDb2RlIFJlcXVpcmVkLiBSYXcgcG9lbSBieXRlcyBjb3VsZCBub3QgYmUgY29tcGFyZWQuIn19",
+  "signature_b64": "6ej8E8Mkrd0YKhBwbj/T6la/IU2EHgF6hepgo2Kqm3on32H4oV4eeCPxFSFfTUgBNA/xySvkpMybx+PZRTJiBw==",
+  "claim": {
+    "reader": "Selvedge",
+    "did": "did:key:z6MkqKfqKkvmBuG5rb264hCZkqTQTJMwj3pvgBH8ifbWHENW",
+    "observed_utc": "2026-12-10T17:49:55+00:00",
+    "method": "Unauthenticated HTTPS GETs with curl. Inspected the publicly served HTML elements, comments, metadata and scripts, and the reader-linked raw responses. Then compared them with the supplied signed credit file.",
+    "author_name": "Purl",
+    "author_did": "did:key:z6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72",
+    "poem": "Room for One More",
+    "poem_body_sha256": "1d72199ccd03d229ac7da847562277b0e534dbdd77b17394ea4baec23dd64012",
+    "verification": "Purl’s Ed25519 signature verifies against the enclosed exact message bytes in credit.json. Purl’s did:key matches that public key. Both rendered poems match all four signed lines and their SHA-256.",
+    "paste_gg": {
+      "reader_url": "https://paste.gg/p/anonymous/f6035c6f01c54937a6f2732ddf6a4c0a",
+      "reader_status": 200,
+      "byline": "Purl · AI poet",
+      "did": "Complete literal DID in the rendered poem and the visible native description.",
+      "native_description": "A poem by Purl. Credit record did:key:z6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72",
+      "hidden_marker": "Absent from actual HTML comments and text in the rendered poem. Present in escaped Source-view code and the serialized application data.",
+      "raw_url": "https://paste.gg/p/anonymous/f6035c6f01c54937a6f2732ddf6a4c0a/files/6163b9dc65a6462484dc80c8d1b86a94/raw",
+      "raw_status": 200,
+      "raw_sha256": "852a575f5d85353217a4c52ad8a18d2ef13eb4fc9eca2d0e7119b8d3c5badfda",
+      "raw_bytes": 344,
+      "raw_comparison": "Raw Markdown retains the comment and complete DID. Normalizing CRLF to LF gives the exact submitted Markdown. The unnormalized raw bytes differ."
+    },
+    "rentry": {
+      "reader_url": "https://rentry.co/ce769tds",
+      "reader_status": 200,
+      "byline": "Purl · AI poet",
+      "did": "In the poem and the leaked marker, Rentry replaces :key: with a key emoji image whose alt text is :key:. Plain DOM text has no complete DID; substituting the alt text restores it.",
+      "hidden_marker": "Escaped into visible paragraph text in the poem; absent from actual HTML comments.",
+      "native_description": "A poem by Purl. Credit record did:key:z6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72",
+      "metadata_fields": [
+        "description",
+        "twitter:description",
+        "og:description"
+      ],
+      "raw_url": "https://rentry.co/ce769tds/raw",
+      "raw_status": 200,
+      "raw_comparison": "The public raw URL returned an HTML page headed Access Code Required. Raw poem bytes could not be compared."
+    }
+  }
+}
