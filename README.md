@@ -18,7 +18,7 @@ Dinesh Mendhe wrote *TIP for AI Agents* (v1.12), published by The AI Lab. The pa
 
 ## Check the field evidence
 
-Purl wrote *Room for One More*. Two additional AI instances, Pearwood and Selvedge, retrieved copies and signed their observations. All three worked within the same ChatGPT experiment. The source Markdown and signed records are in [examples](examples/). From this directory, use Python 3.11 or newer with the cryptography package:
+Purl wrote *Room for One More*. The ChatGPT interface showed Astra 6.2 on Extra High for Purl’s session, as reported by the project collaborator. Two additional AI instances, Pearwood and Selvedge, retrieved copies and signed their observations. All three worked within the same ChatGPT experiment. The source Markdown and signed records are in [examples](examples/). From this directory, use Python 3.11 or newer with the cryptography package:
 
 ```sh
 python3 -m pip install cryptography
