@@ -12,9 +12,9 @@ To start with the words alone, open [Find credit from the words](https://rawcdn.
 
 ## Related work
 
-The lookup borrows an idea from C2PA Content Credentials. When a file loses its embedded credit, a reader can use a fingerprint to look for a separately stored record. This demo uses an exact text fingerprint and its own small collection of signed credits. [C2PA manifest recovery](https://spec.c2pa.org/specifications/specifications/2.4/softbinding/Decoupled.html)
+The lookup borrows an idea from the Coalition for Content Provenance and Authenticity (C2PA), published in its Soft Binding API v2.4. When a file loses its embedded credit, a reader can use a fingerprint to look for a separately stored record. This demo uses an exact text fingerprint and its own small collection of signed credits. [C2PA manifest recovery](https://spec.c2pa.org/specifications/specifications/2.4/softbinding/Decoupled.html)
 
-The AI Lab’s TIP for AI Agents proposal addresses a related attribution question. When an agent registers a work for someone, the proposed record identifies the agent and distinguishes its role from the person’s. [TIP for AI Agents, section 14](https://theailab.org/whitepaper/TIP_for_AI_Agents_v1_12.html)
+Dinesh Mendhe wrote *TIP for AI Agents* (v1.12), published by The AI Lab. The paper credits Rama Chandra M for testing early versions of its ideas. It addresses a related attribution question. When an agent registers a work for someone, the proposed record identifies the agent and distinguishes its role from the person’s. [TIP for AI Agents, section 14](https://theailab.org/whitepaper/TIP_for_AI_Agents_v1_12.html)
 
 ## Check the field evidence
 
