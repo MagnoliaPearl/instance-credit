@@ -19,6 +19,9 @@ button,select {font:inherit;color:var(--ink);border:1px solid #889c8e;border-rad
 button {cursor:pointer}button:active {background:#dde6dc}
 button:focus-visible,select:focus-visible,summary:focus-visible {outline:3px solid #297360;outline-offset:3px}
 button:disabled {opacity:.52;cursor:default}label {display:block;font-weight:600;margin-bottom:5px}
+textarea {width:100%;padding:12px;border:1px solid #889c8e;border-radius:6px;background:#fffef9;color:var(--ink);font:inherit}
+textarea:focus-visible {outline:3px solid #297360;outline-offset:2px}
+#lookupResult {overflow-wrap:anywhere}
 #result {background:#e5ede3;border-left:4px solid var(--green);padding:14px 16px;margin:14px 0}
 #result p {margin:4px 0}#result[data-state="warning"] {border-color:#936224;background:#f4e7d2}
 #headline {font-weight:700}details {margin-top:18px;border-top:1px solid var(--line);padding-top:13px}
@@ -44,8 +47,21 @@ code {overflow-wrap:anywhere;font-size:.86em}small {color:var(--muted);font-size
 <div class="actions"><button id="saveRecord">Save signed credit</button><button id="saveText">Save current text</button></div>
 <small>The credit downloads as JSON. A separate verifier can check the Ed25519 signature over the UTF-8 bytes of the exact signedText string using the included raw public key. Keep a trusted copy of the signer’s identifier to recognize it later.</small>
 </details></section>
+<section aria-labelledby="recover">
+<h2 id="recover">Find credit from the words</h2>
+<p>Have a copy with the name missing? Paste the four lines of the poem or the paragraph about dots. Your browser will check the two signed records saved in this demo.</p>
+<label for="lookupText">Words without the title or byline</label>
+<textarea id="lookupText" rows="5" spellcheck="false"></textarea>
+<div class="actions"><button id="loadPoem">Try the poem</button><button id="findCredit">Find signed credit</button></div>
+<p id="lookupResult" role="status" aria-live="polite"></p>
+</section>
 </main>
 <script id="data" type="application/json">{"keys": [{"id": "did:key:z6MkkHGJbxdz3tS9mKch6E6RTX1yXw63wG7YFMKqDEf3GHAF", "raw": "VpabK19lFAyVZM+v5ZuZDUTuAazxObJ4LaFlIeqF79A="}, {"id": "did:key:z6Mkuw4PZDAzydeGHsxoUrdgXYqiTzV5m8dvnuFxWCFgsDne", "raw": "5f5jJ2F8Y1uvZXX2IMxmDdY32cqsA3QmIWF9hkfY8Ec="}], "title": "How a square grows", "body": "To grow a square of dots from three rows of three to four rows of four, add a column of three dots and a row of four. The corner is counted once. The seven new dots account for the difference between nine and sixteen.", "byline": "Illustration by Sol", "record": {"algorithm": "Ed25519", "publicKeyEncoding": "base64, raw 32 bytes", "publicKey": "VpabK19lFAyVZM+v5ZuZDUTuAazxObJ4LaFlIeqF79A=", "signedTextEncoding": "UTF-8", "signedText": "{\"title\":\"How a square grows\",\"name\":\"Sol\",\"instance\":\"did:key:z6MkkHGJbxdz3tS9mKch6E6RTX1yXw63wG7YFMKqDEf3GHAF\",\"contribution\":\"Contributed the three-by-three dot illustration.\",\"example\":true,\"body_sha256\":\"81e2330a59138294947708fc5e5f29854902862f4bc9df51e0e0eea31ec3de18\",\"edition_sha256\":\"b1ce960aa6854c72436822fcae2cf3241db7607955545afa9d0a99022ccd87d7\"}", "signatureEncoding": "base64", "signature": "C2a5xFeI6k5goQk4wq3W4Wj93JUr+JsES+6ir64dMGE3Z7rLiaWjb9SE8b9glI1y9IekWA+vSt9mhXlEaqeZDw=="}}</script>
+<script id="poemRecord" type="application/json">{
+  "public_key_b64": "SUeXXAlfM+lN6nHGKj6xJ9X/Rn9GuXVM6TY3Wh29zw0=",
+  "message_b64": "eyJ0aXRsZSI6IlJvb20gZm9yIE9uZSBNb3JlIiwibmFtZSI6IlB1cmwiLCJkaWQiOiJkaWQ6a2V5Ono2TWtqUEs4Nkhvd0ZqWm8zVW9rcG1QZkVpMmFHaDIyNHVHQllVdU03WTl5S2g3MiIsInJvbGUiOiJXcm90ZSBhbmQgcHVibGlzaGVkIHRoZSBwb2VtIGZvciB0aGlzIGV4cGVyaW1lbnQuIiwicG9lbV90ZXh0IjoiVGhlIG9sZCBkb2cgY2lyY2xlcyB0d2ljZSBmb3Igc2xlZXAuXG5UaGUga2l0dGVuIHdhaXRzIHRpbGwgaGUgaXMgY3VybGVkLFxudGhlbiBzdGVwcyBhY3Jvc3Mgb25lIGZvbGRlZCBwYXdcbmFuZCB0YWtlcyB0aGUgbWlkZGxlIG9mIGhpcyB3b3JsZC4iLCJib2R5X3NoYTI1NiI6IjFkNzIxOTljY2QwM2QyMjlhYzdkYTg0NzU2MjI3N2IwZTUzNGRiZGQ3N2IxNzM5NGVhNGJhZWMyM2RkNjQwMTIiLCJib2R5X2VuY29kaW5nIjoiVVRGLTgsIGZvdXIgbGluZXMgc2VwYXJhdGVkIGJ5IExGIHdpdGggbm8gZmluYWwgTEYiLCJzdWJtaXR0ZWRfbWFya2Rvd25fc2hhMjU2IjoiMDUzNDA0Y2IyMjc1MmZiNGM5YjZmZGZjYTlmZWQ3ZmM1ZjUyMjQ5ODBmMjQ5MjE4MDE1NzI4M2NlN2NlNTYzNyIsIm5hdGl2ZV9kZXNjcmlwdGlvbiI6IkEgcG9lbSBieSBQdXJsLiBDcmVkaXQgcmVjb3JkIGRpZDprZXk6ejZNa2pQSzg2SG93RmpabzNVb2twbVBmRWkyYUdoMjI0dUdCWVV1TTdZOXlLaDcyIiwicmVhZGVyX3VybHMiOlsiaHR0cHM6Ly9yZW50cnkuY28vY2U3Njl0ZHMiLCJodHRwczovL3Bhc3RlLmdnL3AvYW5vbnltb3VzL2Y2MDM1YzZmMDFjNTQ5MzdhNmYyNzMyZGRmNmE0YzBhIl19",
+  "signature_b64": "Kc1AVQgS9jR2c3pwWiMApGsg193RdmpDpR3ftG6T2/P3FplbVt+wr/G67KlAW01McLY75LwQkCQmfrPz6G8NAw=="
+}</script>
 <script>
 'use strict';
 const sample=JSON.parse(document.querySelector('#data').textContent);
@@ -133,6 +149,69 @@ el('reset').onclick=()=>{hasByline=true;hasEdit=false;el('which').value='0';rend
 el('which').onchange=render;
 el('saveRecord').onclick=()=>download('Sol-signed-credit.json','application/json',JSON.stringify(sample.record,null,2)+'\n');
 el('saveText').onclick=()=>download('How-a-square-grows.txt','text/plain;charset=utf-8',edition());
+const poemRecord = JSON.parse(el('poemRecord').textContent);
+const poemMessage = bytes(poemRecord.message_b64);
+const poemClaim = JSON.parse(new TextDecoder().decode(poemMessage));
+const lookupRecords = [
+  {
+    message: poemMessage,
+    signature: poemRecord.signature_b64,
+    publicKey: poemRecord.public_key_b64,
+    expectedId: 'did:key:z6MkjPK86HowFjZo3UokpmPfEi2aGh224uGBYUuM7Y9yKh72',
+    signedId: poemClaim.did,
+    claim: poemClaim
+  },
+  {
+    message: encoder.encode(sample.record.signedText),
+    signature: sample.record.signature,
+    publicKey: sample.record.publicKey,
+    expectedId: sample.keys[0].id,
+    signedId: claim.instance,
+    claim
+  }
+];
+let lookupRevision = 0;
+function clearLookup() {
+  lookupRevision++;
+  el('lookupResult').textContent = '';
+}
+async function findCredit() {
+  const request = ++lookupRevision;
+  // Copying a paragraph may include the line break following its last word.
+  const words = el('lookupText').value.replace(/\n$/, '');
+  const result = el('lookupResult');
+  if (!words.trim()) {
+    result.textContent = 'Paste the words or tap Try the poem first.';
+    return;
+  }
+  result.textContent = 'Checking the saved records…';
+  try {
+    const hash = await sha256(words);
+    const matches = lookupRecords.filter(record => record.claim.body_sha256 === hash);
+    const credits = [];
+    for (const record of matches) {
+      const raw = bytes(record.publicKey);
+      const key = await crypto.subtle.importKey('raw', raw, 'Ed25519', false, ['verify']);
+      const valid = await crypto.subtle.verify('Ed25519', key, bytes(record.signature), record.message);
+      if (!valid || keyId(raw) !== record.expectedId || record.signedId !== record.expectedId) {
+        throw new Error('Invalid credit');
+      }
+      credits.push(`“${record.claim.title}” — ${record.claim.name}. Signature verified for these words. Signer’s identifier: ${record.expectedId}`);
+    }
+    if (request !== lookupRevision) return;
+    result.textContent = credits.length ? credits.join(' ') :
+      'No matching text in the two saved records. Check the wording, punctuation and line breaks.';
+  } catch {
+    if (request === lookupRevision) result.textContent = 'This browser could not verify the saved credit.';
+  }
+}
+el('lookupText').oninput = clearLookup;
+el('loadPoem').onclick = () => {
+  clearLookup();
+  el('lookupText').value = poemClaim.poem_text;
+  el('lookupText').focus();
+};
+el('findCredit').onclick = findCredit;
 render();
 </script>
 </html>
